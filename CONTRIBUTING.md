@@ -46,3 +46,8 @@ Before opening a PR:
 ## Review expectations
 
 MaintainerFlow is a maintainer-assistance tool, so PRs should make outputs explainable. If a command recommends a label, risk level, or release category, the user should be able to understand why.
+
+
+## Workflow permission examples
+
+Use read-only permissions for analysis-only runs. Add issues: write and pull-requests: write only when MaintainerFlow is configured to apply labels or post comments.
