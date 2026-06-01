@@ -131,3 +131,8 @@ node dist/cli.js docs --agents
 ## License
 
 MIT
+
+
+## GitHub App authentication roadmap
+
+MaintainerFlow will support GitHub App installation tokens for organizations that prefer scoped automation.
