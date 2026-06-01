@@ -1,6 +1,6 @@
 import type { PullRequestAnalysis, PullRequestFile, PullRequestInput, RiskLevel } from '../types.js';
 
-const SECURITY_PATHS = [/auth/i, /security/i, /token/i, /secret/i, /client/i];
+const SECURITY_PATHS = [/auth/i, /security/i, /token/i, /secret/i, /client/i, /credential/i];
 const CRITICAL_PATHS = [/src\/cli/i, /src\/github/i, /src\/openai/i, /package-lock\.json/i, /package\.json/i, /\.github\/workflows/i];
 
 export async function analyzePullRequest(pr: PullRequestInput): Promise<PullRequestAnalysis> {
